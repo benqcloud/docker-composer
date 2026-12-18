@@ -1,4 +1,4 @@
-FROM php:8.3.37-cli-trixie
+FROM php:8.3.38-cli-trixie
 
 LABEL maintainer="Richard Ting"
 
